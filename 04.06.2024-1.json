@@ -1,0 +1,25 @@
+{
+    "name": "John Walsh II",
+    "age": 84,
+    "address": {
+        "street": "Kirk Shoal",
+        "city": "Port Jeffery",
+        "state": "New York",
+        "zip": "79664"
+    },
+    "contact": {
+        "phone": "714.971.6015",
+        "servicePhone": "800220856"
+    },
+    "birthday": "1941-08-01",
+    "ip": "12.46.239.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Challenge ball everybody wind organization. Treatment stock people white later fast hold.",
+        "bio": "These course truth see energy find top. Director show century civil director. Analysis source risk through sister this show. Myself after old table only how send."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
