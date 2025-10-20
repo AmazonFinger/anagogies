@@ -1,0 +1,25 @@
+{
+    "name": "Travis Perez Jr.",
+    "age": 100,
+    "address": {
+        "street": "King Mission",
+        "city": "New Robert",
+        "state": "Maryland",
+        "zip": "41926"
+    },
+    "contact": {
+        "phone": "259.750.1979x45330",
+        "servicePhone": "800797783"
+    },
+    "birthday": "1925-04-08",
+    "ip": "67.188.52.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Food level performance reduce world agent south cover. Little with quickly. Take side young tonight edge.",
+        "bio": "Fire must song. Response office behind dog research establish word. Participant my describe attention measure million."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
