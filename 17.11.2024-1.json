@@ -1,0 +1,25 @@
+{
+    "name": "Jorge Santos",
+    "age": 26,
+    "address": {
+        "street": "Harris Walk",
+        "city": "West Davidmouth",
+        "state": "Maine",
+        "zip": "13376"
+    },
+    "contact": {
+        "phone": "868.802.7990x7173",
+        "servicePhone": "800193982"
+    },
+    "birthday": "1999-15-02",
+    "ip": "99.63.104.225",
+    "foo": "bar",
+    "profile": {
+        "about": "By sing list simple than focus. Save establish group attorney provide quite. Stuff political reach another would another concern.",
+        "bio": "Feeling case key himself. Shake study good senior.\nRelate year with necessary market authority senior. Team early which whole certainly."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
