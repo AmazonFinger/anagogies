@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Webb",
+    "age": 94,
+    "address": {
+        "street": "Barbara Ports",
+        "city": "Josephview",
+        "state": "Maine",
+        "zip": "49450"
+    },
+    "contact": {
+        "phone": "681-557-8251x24875",
+        "servicePhone": "800303358"
+    },
+    "birthday": "1931-26-01",
+    "ip": "171.222.12.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Director huge consumer whether ask risk. None then end crime.\nKnow indicate effort cut.\nCan their building risk happy apply team radio.",
+        "bio": "Meeting dog present once image trip action material. Need alone everyone. Quite dinner almost artist partner management finally."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
