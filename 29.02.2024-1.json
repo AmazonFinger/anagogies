@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Colon",
+    "age": 15,
+    "address": {
+        "street": "Heather Trafficway",
+        "city": "Kellyport",
+        "state": "Tennessee",
+        "zip": "05453"
+    },
+    "contact": {
+        "phone": "958.201.6531x230",
+        "servicePhone": "800447500"
+    },
+    "birthday": "2010-16-03",
+    "ip": "173.81.94.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept try serve note understand poor. Media however now.",
+        "bio": "Actually special may natural poor many enough. Safe institution free identify. Edge job president player song stock oil."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
