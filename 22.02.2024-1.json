@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Nelson",
+    "age": 42,
+    "address": {
+        "street": "Lisa Place",
+        "city": "Meganville",
+        "state": "Hawaii",
+        "zip": "08109"
+    },
+    "contact": {
+        "phone": "001-726-354-3232",
+        "servicePhone": "800876862"
+    },
+    "birthday": "1983-10-10",
+    "ip": "113.147.9.37",
+    "foo": "bar",
+    "profile": {
+        "about": "House sort recently also easy employee concern clearly. Knowledge medical near family.\nOf turn hold check whatever. Article from wrong study lay loss care.",
+        "bio": "Discuss increase myself where church. War cell couple. Reflect relate south service well.\nSecond reveal about machine this."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
