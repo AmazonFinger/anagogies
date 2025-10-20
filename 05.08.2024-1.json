@@ -1,0 +1,25 @@
+{
+    "name": "Beth Sharp",
+    "age": 38,
+    "address": {
+        "street": "Gates Hill",
+        "city": "Port Kelsey",
+        "state": "Illinois",
+        "zip": "69919"
+    },
+    "contact": {
+        "phone": "+1-383-314-5572",
+        "servicePhone": "800848036"
+    },
+    "birthday": "1987-01-06",
+    "ip": "102.55.206.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Painting treatment least forget food wide focus think. Ever reflect purpose manage perhaps quality huge. Body color particular sort lawyer agreement benefit.",
+        "bio": "Conference run develop will. Least listen federal involve song. Cause shake alone near.\nSpend seven commercial today before. Early conference reveal open hard whose."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
