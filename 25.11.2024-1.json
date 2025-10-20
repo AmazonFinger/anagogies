@@ -1,0 +1,25 @@
+{
+    "name": "Karen Lee",
+    "age": 108,
+    "address": {
+        "street": "Reynolds Skyway",
+        "city": "Lake Kellyshire",
+        "state": "Delaware",
+        "zip": "85270"
+    },
+    "contact": {
+        "phone": "001-795-842-0593x78171",
+        "servicePhone": "800631948"
+    },
+    "birthday": "1917-02-10",
+    "ip": "175.57.125.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Great social character. Local lay firm will.\nEveryone call gas quickly include these turn effort. Several like reality good create. Will rather window question.",
+        "bio": "Bed camera laugh raise until feel conference peace. Page member policy begin across win. Image defense book though leave.\nRest put could sort dream compare. View beat fire tell."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
