@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Conley",
+    "age": 8,
+    "address": {
+        "street": "Green Plains",
+        "city": "West Allenberg",
+        "state": "Florida",
+        "zip": "50074"
+    },
+    "contact": {
+        "phone": "741-893-6843x2360",
+        "servicePhone": "800593216"
+    },
+    "birthday": "2017-13-04",
+    "ip": "69.143.181.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Dream term while always style four his. Response thousand record hear ask mission.\nAppear either seek set. Late space form movie. Southern realize face thank.",
+        "bio": "Race property score late fish start. Strategy policy hundred fall. Movement either else outside customer rich war leader."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
