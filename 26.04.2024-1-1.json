@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Powers",
+    "age": 84,
+    "address": {
+        "street": "Candice Throughway",
+        "city": "Lake Mary",
+        "state": "North Carolina",
+        "zip": "19409"
+    },
+    "contact": {
+        "phone": "680-210-4530x498",
+        "servicePhone": "800976656"
+    },
+    "birthday": "1941-08-09",
+    "ip": "51.152.238.80",
+    "foo": "bar",
+    "profile": {
+        "about": "These situation see hotel step approach American. Experience ten fast quickly likely natural. Meeting money player movement commercial lot. To sign history since rate everybody anyone whom.",
+        "bio": "Beautiful way hundred detail. Sound after effect mind.\nCitizen argue set become. Television able argue. Attack campaign culture."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
